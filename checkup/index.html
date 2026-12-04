@@ -161,8 +161,7 @@
     <h1>Você quer postar, mas <span class="grad">não sabe o quê?</span></h1>
     <p class="lead">Você atende com cuidado, estuda, se dedica a cada pessoa que passa por você. Mas no Instagram, parece que ninguém percebe isso.</p>
     <a class="btn wa-link" href="#">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4z"/></svg>
-      Quero minha vaga
+      Quero minha vaga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
     <p class="note">De R$497 por <b>R$298,20</b> com o cupom CHECKUP200</p>
   </div>
@@ -302,7 +301,7 @@
       <div class="bonus"><b>Bônus:</b> se depois do Check-up você quiser seguir comigo na consultoria <b>Método Autoridade na Saúde</b> em até 7 dias, o valor que você pagou é descontado.</div>
       <a class="btn wa-link" href="#">Quero minha vaga</a>
       <div class="scarce"><span class="dot"></span> Apenas 5 vagas nesta turma</div>
-      <p class="note">Pagamento via Pix ou link de pagamento.</p>
+      <p class="note">Pagamento seguro pela Kiwify: Pix, cartão em até 12x ou boleto.</p>
     </div>
   </div>
 </section>
@@ -317,7 +316,7 @@
     <details><summary>Eu não tenho tempo para postar todo dia. Serve para mim?</summary><p>Serve. As ações que eu passo são pensadas para a sua rotina, não para quem vive de internet. Postar com direção rende mais do que postar muito.</p></details>
     <details><summary>Minha profissão tem regras de publicidade. Você considera isso?</summary><p>Sim. Eu aponto os posts que podem ir contra as regras do seu conselho e te mostro como comunicar com ética, sem perder a sua essência.</p></details>
     <details><summary>Quando recebo o resumo?</summary><p>No mesmo dia do nosso encontro.</p></details>
-    <details><summary>Como faço para garantir a minha vaga?</summary><p>Clique em "Quero minha vaga", fale comigo no WhatsApp e use o cupom CHECKUP200. Assim que o pagamento é confirmado, eu te envio o formulário e marcamos o nosso encontro.</p></details>
+    <details><summary>Como faço para garantir a minha vaga?</summary><p>Clique em "Quero minha vaga" e finalize o pagamento. O cupom CHECKUP200 já entra aplicado. Assim que o pagamento é confirmado, você recebe o formulário e eu te chamo no WhatsApp para marcarmos o nosso encontro.</p></details>
   </div>
 </section>
 
@@ -338,9 +337,8 @@
 <div class="float"><a class="btn wa-link" href="#">Quero minha vaga</a></div>
 
 <script>
-  var msg = "Oi, Geo! Vim pela página e quero garantir minha vaga no Check-up de Perfil com o cupom CHECKUP200.";
-  var url = "https://wa.me/5583991192672?text=" + encodeURIComponent(msg);
-  document.querySelectorAll(".wa-link").forEach(function(a){ a.href = url; a.target = "_blank"; a.rel = "noopener"; });
+  var url = "https://pay.kiwify.com.br/ES1EYA0?coupon=CHECKUP200";
+  document.querySelectorAll(".wa-link").forEach(function(a){ a.href = url; });
 </script>
 </body>
 </html>
